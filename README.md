@@ -40,7 +40,6 @@ User submits site / repo URL ──▶ PreFlight agent (ASI:One)
                                             └──▶ ❌ broken links ──▶ report
 ```
 
-*(Adjust the arrows to match your real flow.)*
 
 ## 🏆 Hackathons
 
@@ -51,7 +50,7 @@ User submits site / repo URL ──▶ PreFlight agent (ASI:One)
 | 2026 | Smart India Hackathon | MALE UAV Digital Twin | [repo](https://github.com/Arnav0107/MALE_UAV_Examiner) |
 | 2026 | Smart India Hackathon | Crypto fraud attribution | [repo](https://github.com/Arnav0107/SIH_2) |
 
-*(Add the result next to each one: winner, finalist, shortlisted.)*
+
 
 ## 🌍 Open source
 
