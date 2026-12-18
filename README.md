@@ -1,7 +1,8 @@
-<h1 align="center">Hey, I'm Arnav 👋</h1>
+<h1 align="center">Arnav · Web3 + AI builder</h1>
 
 <p align="center">
-  CSE @ IIIT Nagpur · Web3 lead · building on Solana, Rust and agentic AI
+  <i>Shipping hackathon projects, one verifiable commit at a time.</i><br>
+  CSE @ IIIT Nagpur · Web3 lead · Solana, Rust, agentic AI, MERN
 </p>
 
 <p align="center">
@@ -12,23 +13,45 @@
 
 ---
 
-## 🔭 Right now
+## ⚡ Right now
 
-- 🦀 Moving my Web3 building to **Solana** (Rust, Anchor), applying to Turbin3
-- 🤖 Shipping **PreFlight**, an ASI:One agent that checks links with Playwright
-- 🔐 Contributing to AI provenance and verifiability tools (OpenOrigin, OpenVerifiableLLM)
-- 🏛️ Building the IIIT Nagpur alumni portal with my team
+- 🔧 **Building:** IIIT Nagpur alumni portal, with my team
+- 🌱 **Learning:** Solana + Anchor, async Rust (tokio)
+- 🤝 **Contributing:** OpenOrigin and OpenVerifiableLLM (AI provenance and verifiability)
+- 🧠 **Thinking about:** how to make AI models and datasets provably trustworthy
 
-## 🛠️ Featured projects
+## 🚀 Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Preflight**](https://github.com/Arnav0107/Preflight) | AI agent that audits links before you ship | Python, Playwright, ASI:One |
+| [**Preflight**](https://github.com/Arnav0107/Preflight) | Working prototype: AI agent that audits links before you ship | Python, Playwright, ASI:One |
 | [**TRASH_TRAIL**](https://github.com/Arnav0107/TRASH_TRAIL) | Contractor accountability and fraud audit platform for Nagpur | TypeScript, Web3 |
-| [**MALE_UAV_Examiner**](https://github.com/Arnav0107/MALE_UAV_Examiner) | Digital twin for a MALE UAV piston engine (health monitoring, fault detection) | Python |
+| [**MALE_UAV_Examiner**](https://github.com/Arnav0107/MALE_UAV_Examiner) | Digital twin for a MALE UAV piston engine: health monitoring, fault detection | Python |
 | [**Prism**](https://github.com/Arnav0107/Prism) | ONE LINE: what Prism does | TypeScript |
 | [**CREDIT_BRIDGE**](https://github.com/Arnav0107/CREDIT_BRIDGE) | ONE LINE: what CREDIT_BRIDGE does | TypeScript |
-| [**mini-redis**](https://github.com/Arnav0107/mini-redis) | Redis clone with async Rust | Rust, tokio |
+| [**mini-redis**](https://github.com/Arnav0107/mini-redis) | Redis clone built with async Rust | Rust, tokio |
+
+## 🧩 How PreFlight works
+
+```
+User submits site / repo URL ──▶ PreFlight agent (ASI:One)
+                                    └──▶ Playwright crawls every link
+                                            ├──▶ ✅ working links
+                                            └──▶ ❌ broken links ──▶ report
+```
+
+*(Adjust the arrows to match your real flow.)*
+
+## 🏆 Hackathons
+
+| When | Event | Project | Link |
+|---|---|---|---|
+| 2026 | CodeForge 2026 (E-01) | Decentralized Environmental Data Provenance | [repo](https://github.com/Arnav0107/CF26--E-01--HalfStacks) |
+| 2026 | Vikasit Nagpur | TrashTrail | [repo](https://github.com/Arnav0107/Viksit_Nagpur) |
+| 2026 | Smart India Hackathon | MALE UAV Digital Twin | [repo](https://github.com/Arnav0107/MALE_UAV_Examiner) |
+| 2026 | Smart India Hackathon | Crypto fraud attribution | [repo](https://github.com/Arnav0107/SIH_2) |
+
+*(Add the result next to each one: winner, finalist, shortlisted.)*
 
 ## 🌍 Open source
 
@@ -49,11 +72,16 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
 
-## 📊 Stats
+## 📊 GitHub stats
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Arnav0107&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnav0107&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center"><i>Open to internships at product and AI-focused teams. Reach out.</i></p>
+## 🤝 Let's build
+
+- 🔍 **Looking for:** internships at product and AI teams, Solana and Web3 collaborators, hackathon teammates, open-source projects to contribute to
+- 📬 **Reach me:** arnavbansal.edu@gmail.com
+
+<p align="center"><i>Break it, fix it, ship it.</i></p>
